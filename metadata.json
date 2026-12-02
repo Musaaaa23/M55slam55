@@ -1,0 +1,6 @@
+{
+  "name": "مِرصاد التداول | بوت التداول وتيليجرام",
+  "description": "منصة متكاملة لإدارة بوت التداول الآلي، تحليل المؤشرات الفنية الحية، وتنفيذ الصفقات مع إشعارات وأوامر تيليجرام الفورية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
